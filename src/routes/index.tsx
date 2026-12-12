@@ -45,6 +45,7 @@ const img = (id: string, width = 1400) =>
 const services = [
   {
     n: "01",
+    slug: "container-loading-unloading",
     title: "Container Loading & Unloading",
     text: "Controlled container handling for yards, warehouses and project sites.",
     image: product1,
@@ -53,6 +54,7 @@ const services = [
   },
   {
     n: "02",
+    slug: "crane-rental",
     title: "Hydraulic Crane Rental",
     text: "Flexible crane rental support planned around your site conditions.",
     image: product3,
@@ -60,6 +62,7 @@ const services = [
   },
   {
     n: "03",
+    slug: "machinery-loading-unloading",
     title: "Heavy Machinery Shifting",
     text: "Practical lifting and relocation support for industrial equipment.",
     image: product2,
@@ -67,6 +70,7 @@ const services = [
   },
   {
     n: "04",
+    slug: "industrial-equipment-shifting",
     title: "Industrial Equipment Installation",
     text: "Lift planning and on-site placement for critical equipment.",
     image: product4,
@@ -182,7 +186,7 @@ function HomePage() {
               <button className="button button-yellow" onClick={openQuote}>
                 Request a quote <ArrowRight size={17} />
               </button>
-              <a className="button button-outline" href="#fleet">
+              <a className="button button-outline" href="/fleet">
                 Explore our fleet <ChevronRight size={17} />
               </a>
             </div>
@@ -197,10 +201,25 @@ function HomePage() {
         </section>
         <section className="service-strip">
           <div className="container strip-grid">
-            <Strip icon={Truck} title="Heavy lifting" text="Solutions" />
-            <Strip icon={Container} title="Container" text="Handling" />
-            <Strip icon={Zap} title="Machinery" text="Shifting" />
-            <Strip icon={ShieldCheck} title="Safety-first" text="Operations" />
+            <Strip
+              icon={Truck}
+              title="Heavy lifting"
+              text="Solutions"
+              href="/services/crane-rental"
+            />
+            <Strip
+              icon={Container}
+              title="Container"
+              text="Handling"
+              href="/services/container-loading-unloading"
+            />
+            <Strip
+              icon={Zap}
+              title="Machinery"
+              text="Shifting"
+              href="/services/machinery-loading-unloading"
+            />
+            <Strip icon={ShieldCheck} title="Safety-first" text="Operations" href="/about" />
           </div>
         </section>
         <section className="about section container" id="about">
@@ -302,7 +321,7 @@ function HomePage() {
                     <div>
                       <h3>{s.title}</h3>
                       <p>{s.text}</p>
-                      <a href="#contact">
+                      <a href={`/services/${s.slug}`}>
                         Explore service <ArrowRight size={15} />
                       </a>
                     </div>
@@ -476,7 +495,7 @@ function HomePage() {
                   <em>Real intent.</em>
                 </h2>
               </div>
-              <a className="text-link" href="#contact">
+              <a className="text-link" href="/projects">
                 View project enquiries <ArrowRight size={16} />
               </a>
             </div>
@@ -550,7 +569,7 @@ function HomePage() {
                   <Check size={15} /> Operational planning
                 </span>
               </div>
-              <a className="text-link light-link" href="#contact">
+              <a className="text-link light-link" href="/contact">
                 Discuss your requirements <ArrowRight size={16} />
               </a>
             </div>
@@ -568,7 +587,7 @@ function HomePage() {
                 <em>answered.</em>
               </h2>
               <p>Have a question that is not here? Our team is one message away.</p>
-              <a className="text-link" href="#contact">
+              <a className="text-link" href="/contact">
                 Ask the team <ArrowRight size={16} />
               </a>
             </div>
@@ -752,15 +771,25 @@ function HomePage() {
     </div>
   );
 }
-function Strip({ icon: Icon, title, text }: { icon: typeof Truck; title: string; text: string }) {
+function Strip({
+  icon: Icon,
+  title,
+  text,
+  href,
+}: {
+  icon: typeof Truck;
+  title: string;
+  text: string;
+  href: string;
+}) {
   return (
-    <div className="strip-item">
+    <a className="strip-item" href={href}>
       <Icon size={25} />
       <span>
         <strong>{title}</strong>
         {text}
       </span>
       <ArrowRight size={15} />
-    </div>
+    </a>
   );
 }
