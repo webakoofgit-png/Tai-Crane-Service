@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" role="img" aria-labelledby="title desc">
+  <title id="title">TAI Crane Services</title>
+  <desc id="desc">TAI Crane Services logo with a yellow mobile crane</desc>
+  <rect width="760" height="260" fill="white" fill-opacity="0"/>
+  <g fill="none" stroke="#f5b400" stroke-width="9" stroke-linecap="square">
+    <path d="M18 106V27h270"/><path d="M18 106l18 92"/><path d="M36 198h46"/><path d="M98 198h82"/>
+  </g>
+  <g fill="#111820" stroke="#111820">
+    <text x="62" y="145" font-family="Arial Black,Arial,sans-serif" font-size="112" font-style="italic" font-weight="900" letter-spacing="-12">TAI</text>
+    <path d="M302 145h253l24 36H292z"/>
+    <path d="M345 144l78-83h24l-55 83z"/>
+    <path d="M405 63l172-28 9 15-156 48z" fill="#f5b400" stroke="#111820" stroke-width="8"/>
+    <path d="M553 52l28-7 13 30-31 15z" fill="#f5b400"/>
+    <path d="M583 75l-3 73h16l8-75z"/>
+    <path d="M598 145l20 17-6 10-21-16z" fill="#f5b400"/>
+    <path d="M343 143h-25l-13 45h40z" fill="#f5b400"/>
+    <path d="M458 145h69l-6 43h-72z" fill="#f5b400"/>
+    <path d="M536 145h78l-4 43h-82z" fill="#f5b400"/>
+    <circle cx="353" cy="187" r="18" fill="#111820"/><circle cx="568" cy="187" r="18" fill="#111820"/>
+    <path d="M335 205h250" stroke="#111820" stroke-width="8"/>
+  </g>
+  <text x="66" y="232" fill="#111820" font-family="Arial Black,Arial,sans-serif" font-size="34" font-style="italic" font-weight="900" letter-spacing="2">CRANE SERVICES</text>
+  <path d="M66 241h492" stroke="#111820" stroke-width="5"/>
+  <g fill="#f5b400"><path d="M635 205l22-27h20l-22 27z"/><path d="M668 205l22-27h20l-22 27z"/><path d="M701 205l22-27h20l-22 27z"/></g>
+</svg>
